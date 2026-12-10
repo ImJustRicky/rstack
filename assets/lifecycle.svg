@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">How a skill earns its folder</title>
+  <desc id="desc">Four steps: notice a workflow repeating, write the smallest skill, test it on real work, then keep or cut it based on whether it improves the result.</desc>
+
+  <rect width="1280" height="320" rx="24" fill="#f4f1ea"/>
+
+  <!-- track -->
+  <line x1="84" y1="86" x2="996" y2="86" stroke="#d8d2c6" stroke-width="2"/>
+  <g fill="#101318">
+    <circle cx="84" cy="86" r="8"/>
+    <circle cx="388" cy="86" r="8"/>
+    <circle cx="692" cy="86" r="8"/>
+  </g>
+  <circle cx="996" cy="86" r="10" fill="#e8502f"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" letter-spacing="2" fill="#c2410c">
+    <text x="72" y="52">01</text>
+    <text x="376" y="52">02</text>
+    <text x="680" y="52">03</text>
+    <text x="984" y="52">04</text>
+  </g>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5" fill="#101318">
+    <text x="72" y="162">Notice</text>
+    <text x="376" y="162">Write</text>
+    <text x="680" y="162">Test</text>
+    <text x="984" y="162">Keep or cut</text>
+  </g>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#565d66">
+    <text x="72" y="214">A workflow repeats</text>
+    <text x="72" y="252">in real work.</text>
+
+    <text x="376" y="214">The smallest skill,</text>
+    <text x="376" y="252">with clear checks.</text>
+
+    <text x="680" y="214">On a real or</text>
+    <text x="680" y="252">synthetic task.</text>
+
+    <text x="984" y="214">Only if it improves</text>
+    <text x="984" y="252">the result.</text>
+  </g>
+</svg>

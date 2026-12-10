@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 - 2026-12-10
+
+- Added `launch-check` for public sites and apps: inventory what the product actually collects, sells, tracks, and claims; check privacy, terms, cookie, and refund pages against that reality; verify reviews, claims, and asset rights; test accessibility by automation plus keyboard and screen-reader passes.
+- Kept the boundary honest: security stays with `patch-check`, interface quality with `unslop-ui`, and no finding is ever dressed up as legal advice or a compliance guarantee.
+
 ## 0.3.0 - 2026-12-10
 
 - Added `make-it-a-check` for repeated agent corrections and growing instruction files: classify each rule from evidence, route it to the smallest effective layer from interface design through CI, implement and test checks one at a time, and delete the prose a check now carries.
